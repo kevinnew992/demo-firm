@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers — NovaWeb Studios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-loading">
+  <div class="page-loader" id="pageLoader"><div class="loader-orbit"><span></span><span></span><span></span></div><p class="loader-text">NovaWeb Studios</p></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="logo" href="index.html"><span class="logo__mark">◆</span><span class="logo__text">NovaWeb <em>Studios</em></span></a>
+      <nav class="nav" id="mainNav" aria-label="Primary">
+        <a class="nav__link" href="index.html">Home</a>
+        <a class="nav__link" href="about.html">About</a>
+        <a class="nav__link" href="contact.html">Contact</a>
+        <a class="nav__link is-active" href="join.html">Careers</a>
+        <a class="nav__link" href="login.php">Login</a>
+        <a class="nav__link nav__link--cta" href="register.php">Register</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="page-hero container reveal">
+      <p class="section__eyebrow">Careers</p>
+      <h1>Join the studio</h1>
+      <p class="section__lead">Build next-generation web experiences with a team that sweats the details.</p>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="glass-card reveal">
+          <p class="section__eyebrow">Culture</p>
+          <h2 class="section__title" style="font-size:1.5rem;">How we work</h2>
+          <p class="card__text">Async-first collaboration, deep focus blocks, and critique sessions that make the work better — never smaller. We celebrate craft, curiosity, and kind feedback.</p>
+        </div>
+        <div class="glass-card reveal">
+          <p class="section__eyebrow">Benefits</p>
+          <ul class="card__text" style="padding-left:1.1rem;margin:0;">
+            <li>Health stipend &amp; home office budget</li>
+            <li>Learning budget for courses &amp; conferences</li>
+            <li>Flexible hours across time zones</li>
+            <li>Profit sharing on flagship engagements</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Open positions</p>
+          <h2 class="section__title">Roles we’re hiring for</h2>
+        </div>
+        <div class="grid-3">
+          <div class="glass-card reveal"><h3 class="card__title">Senior PHP Engineer</h3><p class="card__text">Own features on our client dashboards and admin tooling.</p></div>
+          <div class="glass-card reveal"><h3 class="card__title">Product Designer</h3><p class="card__text">Ship interfaces from discovery to dev-ready specs.</p></div>
+          <div class="glass-card reveal"><h3 class="card__title">Growth Marketer</h3><p class="card__text">Tell the NovaWeb story across channels with experiments that scale.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="glass-card form-card reveal">
+          <h2 class="section__title" style="font-size:1.45rem;">Apply now</h2>
+          <p class="card__text">Upload your CV (PDF, DOC, or DOCX — max 5MB) and tell us why NovaWeb.</p>
+          <form class="stack" action="submit-job.php" method="post" enctype="multipart/form-data" autocomplete="on">
+            <div class="form-grid form-grid--2">
+              <div class="field">
+                <label for="jname">Full name *</label>
+                <input class="input" id="jname" name="full_name" type="text" required maxlength="120">
+              </div>
+              <div class="field">
+                <label for="jemail">Email *</label>
+                <input class="input" id="jemail" name="email" type="email" required maxlength="190">
+              </div>
+            </div>
+            <div class="form-grid form-grid--2">
+              <div class="field">
+                <label for="jphone">Phone *</label>
+                <input class="input" id="jphone" name="phone" type="tel" required maxlength="40">
+              </div>
+              <div class="field">
+                <label for="jpos">Position *</label>
+                <select class="select" id="jpos" name="position" required>
+                  <option value="">Select…</option>
+                  <option>Senior PHP Engineer</option>
+                  <option>Product Designer</option>
+                  <option>Growth Marketer</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="jcover">Cover letter *</label>
+              <textarea class="textarea" id="jcover" name="cover_letter" required maxlength="8000"></textarea>
+            </div>
+            <div class="field">
+              <label for="jcv">CV upload *</label>
+              <input class="input" id="jcv" name="cv" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required>
+            </div>
+            <button class="btn btn--primary" type="submit">Submit application</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo logo--footer" href="index.html"><span class="logo__mark">◆</span><span class="logo__text">NovaWeb <em>Studios</em></span></a>
+        <p class="footer__tag">We craft luminous digital experiences for ambitious brands.</p>
+      </div>
+      <div>
+        <h4 class="footer__title">Explore</h4>
+        <ul class="footer__links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="join.html">Careers</a></li>
+          <li><a href="login.php">Client Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer__title">Services</h4>
+        <ul class="footer__links">
+          <li><a href="index.html#services">Web Development</a></li>
+          <li><a href="index.html#services">UI/UX</a></li>
+          <li><a href="index.html#services">E‑Commerce</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer__title">Studio</h4>
+        <p class="footer__meta">hello@novawebstudios.com</p>
+        <p class="footer__meta">+1 (555) 014‑Nova</p>
+        <div class="social-row">
+          <a href="#" class="social" aria-label="LinkedIn">in</a>
+          <a href="#" class="social" aria-label="X">𝕏</a>
+          <a href="#" class="social" aria-label="Dribbble">Db</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 NovaWeb Studios. All rights reserved.</p>
+      <a class="footer__admin" href="admin/login.php">Admin</a>
+    </div>
+  </footer>
+  <div class="toast-host" id="toastHost" aria-live="polite"></div>
+  <button type="button" class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

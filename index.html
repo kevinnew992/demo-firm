@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaWeb Studios — Digital Experiences</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-loading">
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-orbit"><span></span><span></span><span></span></div>
+    <p class="loader-text">NovaWeb Studios</p>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="logo" href="index.html"><span class="logo__mark">◆</span><span class="logo__text">NovaWeb <em>Studios</em></span></a>
+      <nav class="nav" id="mainNav" aria-label="Primary">
+        <a class="nav__link is-active" href="index.html">Home</a>
+        <a class="nav__link" href="about.html">About</a>
+        <a class="nav__link" href="contact.html">Contact</a>
+        <a class="nav__link" href="join.html">Careers</a>
+        <a class="nav__link" href="login.php">Login</a>
+        <a class="nav__link nav__link--cta" href="register.php?return=request-project.php">Register</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <div class="hero__badge"><span>●</span> Future-ready web studio</div>
+          <h1 class="hero__title">We Build <span class="gradient-text">Powerful Digital Experiences</span></h1>
+          <p class="hero__lead">Modern websites, branding, and digital solutions for businesses worldwide.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="register.php?return=request-project.php">Get Started</a>
+            <a class="btn btn--ghost" href="#portfolio">View Projects</a>
+            <a class="btn btn--ghost" href="login.php?return=request-project.php" title="Sign in to submit a project">Start Project</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero-orbs">
+            <div class="hero-orb hero-orb--1"></div>
+            <div class="hero-orb hero-orb--2"></div>
+            <div class="hero-orb hero-orb--3"></div>
+          </div>
+          <div class="hero-card" data-tilt>
+            <p style="margin:0 0 .5rem;color:var(--muted);font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;">Live preview</p>
+            <p style="margin:0;font-family:var(--display);font-size:1.35rem;">Velocity, clarity, conversion.</p>
+            <div style="margin-top:1rem;height:6px;border-radius:99px;background:rgba(255,255,255,.06);overflow:hidden;">
+              <div style="width:72%;height:100%;background:linear-gradient(90deg,var(--cyan),var(--violet));border-radius:inherit;animation:pulse 2s ease-in-out infinite;"></div>
+            </div>
+            <p style="margin:1rem 0 0;color:var(--muted);font-size:.9rem;">Glass UI · Motion · Performance budgets baked in.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Services</p>
+          <h2 class="section__title">Everything you need to launch</h2>
+          <p class="section__lead">From first sketch to scalable deployment — we ship polished products with obsessive attention to detail.</p>
+        </div>
+        <div class="grid-3">
+          <article class="glass-card reveal">
+            <div class="card__icon">◇</div>
+            <h3 class="card__title">Website Development</h3>
+            <p class="card__text">Fast, accessible sites engineered for SEO, security, and growth on any stack your hosting supports.</p>
+          </article>
+          <article class="glass-card reveal">
+            <div class="card__icon">◈</div>
+            <h3 class="card__title">UI/UX Design</h3>
+            <p class="card__text">Product thinking, wireframes, and high-fidelity interfaces that feel intuitive the first time.</p>
+          </article>
+          <article class="glass-card reveal">
+            <div class="card__icon">▣</div>
+            <h3 class="card__title">E‑Commerce Solutions</h3>
+            <p class="card__text">Checkout flows, catalog UX, and integrations tuned to lift average order value.</p>
+          </article>
+          <article class="glass-card reveal">
+            <div class="card__icon">✦</div>
+            <h3 class="card__title">Branding</h3>
+            <p class="card__text">Visual systems, voice, and motion guidelines that keep every touchpoint unmistakably you.</p>
+          </article>
+          <article class="glass-card reveal">
+            <div class="card__icon">◎</div>
+            <h3 class="card__title">SEO Optimization</h3>
+            <p class="card__text">Technical SEO, structured data, and content patterns designed to compound over time.</p>
+          </article>
+          <article class="glass-card reveal">
+            <div class="card__icon">⬡</div>
+            <h3 class="card__title">Ongoing Partnership</h3>
+            <p class="card__text">Roadmaps, experiments, and iteration cycles so your product never goes stale.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Portfolio</p>
+          <h2 class="section__title">Selected work</h2>
+          <p class="section__lead">Interfaces that glow in the dark — crafted for brands that want to lead.</p>
+        </div>
+        <div class="grid-3">
+          <article class="portfolio-card reveal"><div class="portfolio-card__bg"></div><div class="portfolio-card__body"><span class="portfolio-card__tag">SaaS</span><h3 class="card__title" style="margin:.35rem 0 0;">Nebula Analytics</h3><p class="card__text">Realtime dashboards &amp; onboarding.</p></div></article>
+          <article class="portfolio-card reveal"><div class="portfolio-card__bg"></div><div class="portfolio-card__body"><span class="portfolio-card__tag">E‑Commerce</span><h3 class="card__title" style="margin:.35rem 0 0;">Lumen Supply</h3><p class="card__text">Headless-ready storefront experience.</p></div></article>
+          <article class="portfolio-card reveal"><div class="portfolio-card__bg"></div><div class="portfolio-card__body"><span class="portfolio-card__tag">Brand</span><h3 class="card__title" style="margin:.35rem 0 0;">Aurora Health</h3><p class="card__text">Trust-forward patient journeys.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Testimonials</p>
+          <h2 class="section__title">Teams that felt the spark</h2>
+        </div>
+        <div class="grid-3">
+          <blockquote class="quote reveal"><p class="quote__text">“NovaWeb turned our vague idea into a flagship site in weeks. The motion and polish are unreal.”</p><footer class="quote__who">— Jordan Lee, COO</footer></blockquote>
+          <blockquote class="quote reveal"><p class="quote__text">“Finally a partner who speaks both design and performance. Lighthouse scores went green across the board.”</p><footer class="quote__who">— Sam Rivera, CTO</footer></blockquote>
+          <blockquote class="quote reveal"><p class="quote__text">“Glassmorphism without the gimmick — it feels premium and still loads instantly.”</p><footer class="quote__who">— Priya Shah, Marketing</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Statistics</p>
+          <h2 class="section__title">Proof in the numbers</h2>
+        </div>
+        <div class="stat-grid reveal">
+          <div class="stat"><div class="stat__num" data-count="120" data-suffix="+">0+</div><div class="stat__label">Projects shipped</div></div>
+          <div class="stat"><div class="stat__num" data-count="48" data-suffix="ms">0ms</div><div class="stat__label">Avg. TTFB target</div></div>
+          <div class="stat"><div class="stat__num" data-count="99" data-suffix="%">0%</div><div class="stat__label">Client satisfaction</div></div>
+          <div class="stat"><div class="stat__num" data-count="14" data-suffix="">0</div><div class="stat__label">Industries served</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Why choose us</p>
+          <h2 class="section__title">Engineered delight</h2>
+          <p class="section__lead">We obsess over micro-interactions, accessibility, and measurable outcomes — not trends for their own sake.</p>
+        </div>
+        <div class="grid-2">
+          <div class="glass-card reveal"><h3 class="card__title">Performance first</h3><p class="card__text">Lean assets, smart caching, and PHP-friendly deployments that fly on shared hosting.</p></div>
+          <div class="glass-card reveal"><h3 class="card__title">Transparent process</h3><p class="card__text">Weekly demos, shared boards, and clear timelines — you always know what ships next.</p></div>
+          <div class="glass-card reveal"><h3 class="card__title">Security baked in</h3><p class="card__text">Prepared statements, hardened sessions, and pragmatic hardening for real-world traffic.</p></div>
+          <div class="glass-card reveal"><h3 class="card__title">Human support</h3><p class="card__text">Direct access to the people building your product — no ticket black holes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">Technologies</p>
+          <h2 class="section__title">Tools we love</h2>
+        </div>
+        <div class="pill-row reveal">
+          <span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">JavaScript</span><span class="pill">PHP</span><span class="pill">MySQL</span>
+          <span class="pill">Apache</span><span class="pill">Figma</span><span class="pill">Git</span><span class="pill">cPanel</span><span class="pill">REST APIs</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="section__eyebrow">FAQ</p>
+          <h2 class="section__title">Answers, upfront</h2>
+        </div>
+        <div class="reveal">
+          <details class="faq-item"><summary>How does the project request process work?</summary><p>Create an account, submit your brief, and track status from your dashboard while we review details.</p></details>
+          <details class="faq-item"><summary>Can you work with shared hosting?</summary><p>Yes — we specialize in lean PHP/MySQL stacks that run beautifully on XAMPP, Laragon, and typical cPanel hosts.</p></details>
+          <details class="faq-item"><summary>Do I need Node.js in production?</summary><p>No. Our default delivery is framework-free front-ends plus PHP — simple to deploy anywhere.</p></details>
+          <details class="faq-item"><summary>What is the typical timeline?</summary><p>Marketing sites often ship in 3–6 weeks; larger builds get a phased roadmap after discovery.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container reveal">
+        <div class="cta-banner">
+          <h2 class="section__title" style="margin-top:0;">Ready to glow online?</h2>
+          <p class="section__lead" style="max-width:560px;margin-inline:auto;">Tell us about your vision — we will translate it into a luminous, high-performance experience.</p>
+          <div class="hero__actions" style="justify-content:center;margin-top:1.25rem;">
+            <a class="btn btn--primary" href="login.php?return=request-project.php">Start Project</a>
+            <a class="btn btn--ghost" href="contact.html">Talk to us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="logo logo--footer" href="index.html"><span class="logo__mark">◆</span><span class="logo__text">NovaWeb <em>Studios</em></span></a>
+        <p class="footer__tag">We craft luminous digital experiences for ambitious brands.</p>
+      </div>
+      <div>
+        <h4 class="footer__title">Explore</h4>
+        <ul class="footer__links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="join.html">Careers</a></li>
+          <li><a href="login.php">Client Login</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer__title">Services</h4>
+        <ul class="footer__links">
+          <li><a href="index.html#services">Web Development</a></li>
+          <li><a href="index.html#services">UI/UX</a></li>
+          <li><a href="index.html#services">E‑Commerce</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer__title">Studio</h4>
+        <p class="footer__meta">hello@novawebstudios.com</p>
+        <p class="footer__meta">+1 (555) 014‑Nova</p>
+        <div class="social-row">
+          <a href="#" class="social" aria-label="LinkedIn">in</a>
+          <a href="#" class="social" aria-label="X">𝕏</a>
+          <a href="#" class="social" aria-label="Dribbble">Db</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 NovaWeb Studios. All rights reserved.</p>
+      <a class="footer__admin" href="admin/login.php">Admin</a>
+    </div>
+  </footer>
+
+  <div class="toast-host" id="toastHost" aria-live="polite"></div>
+  <button type="button" class="back-top" id="backTop" aria-label="Back to top">↑</button>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
